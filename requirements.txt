@@ -1,0 +1,4 @@
+pypdf==5.1.0
+openai==1.54.4
+python-dotenv==1.0.1
+qdrant-client==1.15.1
